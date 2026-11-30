@@ -7,9 +7,6 @@
     - name: X
       href: https://www.twitter.com/techshessions
       i18n: false
-    - name: Meetup
-      href: https://www.meetup.com/es-ES/Tech-SHEssions/
-      i18n: false
     - name: YouTube
       href: https://www.youtube.com/playlist?list=PLu976vDeELBrxaEJPaQD4itE10WokTJ6B
       i18n: false

@@ -39,7 +39,7 @@ other = "{{.Name}}'s avatar"
 [JoinTheProgramTitle]
 other = 'How do I join the program?'
 [JoinTheProgramDesc]
-other = 'Every year, we launch a new call for Tech SHEssions. We will announce it here, on <a href="https://www.twitter.com/techshessions">X</a>, in the <a href="./#newsletter">newsletter</a> and on our <a href="https://www.meetup.com/es-ES/Tech-SHEssions/">Meetup page</a>, so you can follow us to stay up to date with the latest news.'
+other = 'Every year, we launch a new call for Tech SHEssions. We will announce it here, on <a href="https://www.twitter.com/techshessions">X</a>, on <a href="https://www.linkedin.com/company/techshessions/">LinkedIn</a>, and in the <a href="./#newsletter">newsletter</a> so you can follow us to stay up to date with the latest news.'
 [ReadTermsAndConditions]
 other = '<a href="/en/terms-and-conditions" aria-label="You can read more about joining the program here" class="button primary">Read more here</a>'
 
