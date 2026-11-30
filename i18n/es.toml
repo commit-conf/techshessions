@@ -95,7 +95,7 @@ other = 'Recopilamos información para mejorar nuestros servicios. Esta página 
 [OrganizerIdentification]
 other = "Identificación de la organización"
 [OrganizerIdentificationDesc]
-other = 'Fundación Extrema, dueño del sitio web <a href="http://techshessions.com">http://techshessions.com</a> (en adelante Tech SHEssions), con sede en Paseo de la Ermita del Santo, 40, Local 1, 28010 Madrid; y CIF G86410040. Cualquier incidencia debe ser dirigida a la dirección: <a href="mailto:info@techshessions.com">info@techshessions.com</a>.'
+other = 'Asociación Tech Circle, dueño del sitio web <a href="http://techshessions.com">http://techshessions.com</a> (en adelante Tech SHEssions), con sede en Calle José del Río, 22, 28019 Madrid; y CIF G22899157. Cualquier incidencia debe ser dirigida a la dirección: <a href="mailto:techshessions@commit-conf.com">techshessions@commit-conf.com</a>.'
 [InfoWeCollect]
 other = 'Información que recopilamos'
 [InfoWeCollectDesc]
@@ -138,23 +138,19 @@ other = '<b>Training</b>. Se organizan charlas y webinars por mujeres sobre tema
 [ProgramCalendar]
 other = 'Calendario aproximado: <small>(a las participantes del programa se les entrega el calendario definitivo)</small>'
 [Registration]
-other = 'Comienzos de febrero: presentación de la nueva edición y apertura de las inscripciones.'
+other = 'Mediados de enero: presentación de la nueva edición y apertura de las inscripciones.'
 [Start]
-other = 'Mediados de febrero: selección de las participantes, emparejamiento mentora/mentee y arranque del programa.'
+other = 'Comienzos de febrero: selección de las participantes, emparejamiento mentora/mentee y arranque del programa.'
 [FirstTrainingTalks]
 other = 'Mediados de febrero: charlas formativas'
 [FirstMenteesTalks]
-other = 'Mediados de marzo: primera charla (10m) de las mentees'
-[FirstTrainingWebinars]
-other = 'Comienzos de abril: charlas formativas'
+other = 'Comienzos/Mediados de marzo: primera charla (10m) de las mentees'
 [SecondTrainingTalks]
-other = 'Mediados de abril: segunda charla (15m) de las mentees'
+other = 'Comienzos de abril: sesiones formativas'
 [SecondMenteesTalks]
-other = 'Comienzos de mayo: charlas formativas'
-[ThirdTrainingTalks]
-other = 'Mediados de mayo: tercera charla (20m) de las mentees'
+other = 'Mediados/Finales de abril: segunda charla (15m) de las mentees'
 [ThirdMenteesTalks]
-other = 'Finales de mayo: graduación y finalización del programa'
+other = 'Finales de mayo: tercera charla (20m) de las mentees y finalización del programa'
 
 [Requirements]
 other = 'Para participar en el programa TechSHEssions, debes aceptar las siguiente condiciones. Pedimos:'

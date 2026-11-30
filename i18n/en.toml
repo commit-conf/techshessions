@@ -95,7 +95,7 @@ other = 'We collect information to provide better services. This page explains w
 [OrganizerIdentification]
 other = "Organizer identification"
 [OrganizerIdentificationDesc]
-other = 'Fundación Extrema, owner of the website <a href="http://techshessions.com">http://techshessions.com</a> (hereinafter Tech SHEssions), residing at Paseo de la Ermita del Santo, 40, Local 1, 28010 Madrid; with CIF G86410040. Any inquiries may be directed to the address: <a href="mailto:info@techshessions.com">info@techshessions.com</a>.'
+other = 'Asociación Tech Circle, owner of the website <a href="http://techshessions.com">http://techshessions.com</a> (hereinafter Tech SHEssions), residing at Calle José del Rio, 22, 28019 Madrid; with CIF G22899157. Any inquiries may be directed to the address: <a href="mailto:techshessions@commit-conf.com">techshessions@commit-conf.com</a>.'
 [InfoWeCollect]
 other = 'Information that we collect'
 [InfoWeCollectDesc]
@@ -138,23 +138,19 @@ other = '<b>Training</b>. Women give talks and webinars on useful topics for the
 [ProgramCalendar]
 other = 'Approximate calendar: <small>(we deliver the final calendar to the program participants)</small>'
 [Registration]
-other = 'Beg-February: presentation of the new edition and opening of the inscriptions.'
+other = 'Mid-January: presentation of the new edition and opening of the inscriptions.'
 [Start]
-other = 'Mid-February: the selection of participants, mentor/mentee pairings, and the start of the program.'
+other = 'Beg-February: the selection of participants, mentor/mentee pairings, and the start of the program.'
 [FirstTrainingTalks]
-other = 'Mid-February: training talks'
+other = 'Mid-February: training sessions'
 [FirstMenteesTalks]
-other = 'Mid-March: first talk (10m) of the mentees'
-[FirstTrainingWebinars]
-other = 'End-March: training talks'
+other = 'Beg-Mid March: first talk (10m) of the mentees'
 [SecondTrainingTalks]
-other = 'Beg-April: second talk (15m) of the mentees'
+other = 'Beg-April: training sessions'
 [SecondMenteesTalks]
-other = 'Mid-April: training talks'
-[ThirdTrainingTalks]
-other = 'Mid-May: third talk (20m) of the mentees'
+other = 'Mid-End April: second talk (15m) of the mentees'
 [ThirdMenteesTalks]
-other = 'End-May: graduation and program conclusion'
+other = 'End-May: third talk (20m) of the mentees and program conclusion'
 
 [Requirements]
 other = 'To participate in the TechSHEssions program, you must accept the following conditions. We require:'

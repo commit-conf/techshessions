@@ -13,7 +13,7 @@
   </ul>
   <p>{{ i18n "ProgramCalendar" | safeHTML }}</p>
   <ul class="square">
-    {{ range (slice "Registration" "Start" "FirstTrainingTalks" "FirstMenteesTalks" "FirstTrainingWebinars" "SecondTrainingTalks" "SecondMenteesTalks" "SecondTrainingWebinars" "ThirdTrainingTalks" "ThirdMenteesTalks") }}
+    {{ range (slice "Registration" "Start" "FirstTrainingTalks" "FirstMenteesTalks" "SecondTrainingTalks" "SecondMenteesTalks" "ThirdMenteesTalks") }}
       <li>{{ i18n . | safeHTML }}</li>
     {{ end }}
   </ul>
