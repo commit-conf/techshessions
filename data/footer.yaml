@@ -1,7 +1,7 @@
 - name: Contact
   items:
     - name: E-mail
-      href: mailto:info@techshessions.com
+      href: mailto:techshessions@commit-conf.com
       absolute: true
       i18n: false
     - name: X
