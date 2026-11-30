@@ -34,7 +34,7 @@ jobs:
       # setup node
       - uses: actions/setup-node@v3
         with:
-          node-version: 18
+          node-version: 22
           cache: "npm"
       # install node dependencies
       - run: npm i
